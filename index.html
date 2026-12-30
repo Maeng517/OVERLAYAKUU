@@ -34,6 +34,7 @@
     background: #141414;
     overflow: hidden;
     box-shadow: 0 20px 60px rgba(0, 0, 0, 0.9);
+    container-type: size;
   }
 
   /* Fullscreen mode for OBS (1080x1920) */
@@ -250,7 +251,7 @@
     flex-direction: column;
     align-items: center;
     justify-content: flex-start;
-    padding: 82px 28px 96px;
+    padding: 18.2cqw 6.2cqw 21.3cqw;
     overflow: hidden;
   }
 
@@ -258,24 +259,24 @@
   .title-block {
     text-align: center;
     z-index: 6;
-    margin-top: 24px;
+    margin-top: 5.3cqw;
   }
 
   .neon-title {
-    font-size: 3.1rem;
+    font-size: 11.0cqw;
     font-weight: 700;
     line-height: 1.05;
     text-transform: uppercase;
     color: transparent;
-    -webkit-text-stroke: 2px #ffcf33;
+    -webkit-text-stroke: 0.44cqw #ffcf33;
     text-shadow:
-      0 0 8px rgba(255, 207, 51, 0.85),
-      0 0 22px rgba(255, 207, 51, 0.55);
-    letter-spacing: 2px;
+      0 0 1.8cqw rgba(255, 207, 51, 0.85),
+      0 0 4.9cqw rgba(255, 207, 51, 0.55);
+    letter-spacing: 0.44cqw;
   }
 
   .neon-title.title-md {
-    font-size: 2.45rem;
+    font-size: 8.7cqw;
   }
 
   .letter-anim .char {
@@ -288,50 +289,50 @@
     0%, 100% {
       transform: translateY(0) scale(1);
       color: transparent;
-      -webkit-text-stroke: 2px #ffcf33;
+      -webkit-text-stroke: 0.44cqw #ffcf33;
       text-shadow:
-        0 0 6px rgba(255, 207, 51, 0.55),
-        0 0 14px rgba(255, 207, 51, 0.3);
+        0 0 1.3cqw rgba(255, 207, 51, 0.55),
+        0 0 3.1cqw rgba(255, 207, 51, 0.3);
     }
     28% {
-      transform: translateY(-6px) scale(1.05);
+      transform: translateY(-1.3cqw) scale(1.05);
       color: #ffcf33;
-      -webkit-text-stroke: 2px #fff2b2;
+      -webkit-text-stroke: 0.44cqw #fff2b2;
       text-shadow:
-        0 0 12px rgba(255, 207, 51, 1),
-        0 0 28px rgba(255, 207, 51, 0.85);
+        0 0 2.7cqw rgba(255, 207, 51, 1),
+        0 0 6.2cqw rgba(255, 207, 51, 0.85);
     }
     55% {
       transform: translateY(0) scale(1);
       color: transparent;
-      -webkit-text-stroke: 2px #ffcf33;
+      -webkit-text-stroke: 0.44cqw #ffcf33;
       text-shadow:
-        0 0 8px rgba(255, 207, 51, 0.7),
-        0 0 18px rgba(255, 207, 51, 0.45);
+        0 0 1.8cqw rgba(255, 207, 51, 0.7),
+        0 0 4.0cqw rgba(255, 207, 51, 0.45);
     }
   }
 
   .neon-subtitle {
-    margin-top: 12px;
+    margin-top: 2.7cqw;
     display: inline-block;
-    font-size: 1.35rem;
+    font-size: 4.8cqw;
     font-weight: 700;
-    letter-spacing: 4px;
+    letter-spacing: 0.9cqw;
     color: #fff;
     text-shadow:
-      0 0 10px rgba(255, 207, 51, 0.9),
-      0 0 20px rgba(255, 207, 51, 0.6);
+      0 0 2.2cqw rgba(255, 207, 51, 0.9),
+      0 0 4.4cqw rgba(255, 207, 51, 0.6);
     text-transform: uppercase;
   }
 
   .timer {
-    margin-top: 10px;
+    margin-top: 2.2cqw;
     font-family: 'Rajdhani', sans-serif;
-    font-size: 2rem;
+    font-size: 7.1cqw;
     font-weight: 700;
     color: #ffcf33;
-    letter-spacing: 3px;
-    text-shadow: 0 0 14px rgba(255, 207, 51, 0.85);
+    letter-spacing: 0.67cqw;
+    text-shadow: 0 0 3.1cqw rgba(255, 207, 51, 0.85);
   }
 
   /* Slot untuk Logo/Karakter (kosong sampai user upload) */
@@ -366,7 +367,7 @@
   /* Footer text */
   .footer-text {
     position: absolute;
-    bottom: 24px;
+    bottom: 5.3cqw;
     left: 0;
     right: 0;
     z-index: 7;
@@ -374,24 +375,24 @@
     align-items: center;
     justify-content: center;
     flex-direction: column;
-    gap: 2px;
+    gap: 0.45cqw;
     pointer-events: none;
   }
 
   .footer-tag {
-    font-size: 0.92rem;
-    letter-spacing: 2.5px;
+    font-size: 3.3cqw;
+    letter-spacing: 0.56cqw;
     color: #fff;
     text-transform: uppercase;
     font-weight: 700;
-    text-shadow: 0 0 10px rgba(0, 0, 0, 0.9), 0 0 14px rgba(255, 207, 51, 0.45);
+    text-shadow: 0 0 2.2cqw rgba(0, 0, 0, 0.9), 0 0 3.1cqw rgba(255, 207, 51, 0.45);
   }
 
   .footer-sub {
-    font-size: 0.7rem;
+    font-size: 2.5cqw;
     color: #e2e2e2;
-    letter-spacing: 1.5px;
-    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.9);
+    letter-spacing: 0.33cqw;
+    text-shadow: 0 0.44cqw 1.3cqw rgba(0, 0, 0, 0.9);
   }
 
   /* Bottom Controls Bar */
